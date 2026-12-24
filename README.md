@@ -3,6 +3,7 @@
 **Tus recuerdos, en orden.** Un programa para Windows que te ayuda a quedarte con las fotos que merecen la pena, entre miles. Todo ocurre en tu PC.
 
 - **Analiza** tus carpetas sin mover nada: encuentra copias, ráfagas casi iguales, capturas, memes y fotos borrosas.
+- **Endereza** las fotos que están tumbadas, sin perder calidad.
 - **Revisas** sus propuestas, cambias las que quieras y confirmas de golpe.
 - **Organiza** lo que conservas y te deja buscarlo por persona, fecha, lugar o etiqueta, en un mapa y por viajes.
 
